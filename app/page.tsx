@@ -59,18 +59,46 @@ export default function Home() {
             </Link>
           </div>
         </div>
+<div className="flex flex-col items-center lg:items-end gap-4">
+  
+  {/* IMAGE */}
+  <div className="flex h-80 w-72 items-center justify-center rounded-3xl border border-white/60 bg-white/70 p-4 shadow-xl backdrop-blur transition-colors dark:border-slate-800 dark:bg-mauve-800/70 md:h-96 md:w-80">
+    <Image 
+      src="/Luana1.jpeg"
+      alt="Luana portrait"
+      width={400}
+      height={500}
+      className="h-full w-full rounded-2xl object-cover"
+    />
+  </div>
 
-        <div className="flex justify-center lg:justify-end">
-          <div className="flex h-80 w-72 items-center justify-center rounded-3xl border border-white/60 bg-white/70 p-4 shadow-xl backdrop-blur transition-colors dark:border-slate-800 dark:bg-mauve-800/70 md:h-96 md:w-80">
-            <Image 
-              src="/LuanaPic.jpg"
-              alt="Luana portrait"
-              width={400}
-              height={500}
-              className="h-full w-full rounded-2xl object-cover"
-            />
-          </div>
-        </div>
+  {/* CONTACT */}
+  <div className="flex flex-col gap-3 w-full max-w-xs">
+    
+    <a
+      className="text-center  px-4 py-2 text-2xl font-bold text-mauve-800 dark:text-slate-200"
+    >
+      Contact
+    </a>
+    <a
+      href="mailto:luana.lichtblau@gmail.com"
+      className="text-center rounded-xl border border-violet-300 bg-white px-4 py-2 text-sm font-medium text-mauve-800 shadow-sm transition hover:bg-violet-50 dark:border-violet-700/40 dark:bg-mauve-800 dark:text-slate-200 dark:hover:bg-mauve-700"
+    >
+      luana.lichtblau@gmail.com
+    </a>
+
+    <a
+      href="https://www.linkedin.com/in/luana-lichtblau"
+      target="_blank"
+      rel="noopener noreferrer"
+      className="text-center rounded-xl border border-emerald-700/40 bg-white px-4 py-2 text-sm font-medium text-emerald-700 shadow-sm transition hover:bg-emerald-50 dark:border-emerald-700/40 dark:bg-emerald-950/30 dark:text-emerald-300 dark:hover:bg-emerald-900/40"
+    >
+      LinkedIn Profile
+    </a>
+
+  </div>
+
+</div>
       </section>
 
       <section className="mx-auto max-w-6xl px-6 pb-20 md:px-10">

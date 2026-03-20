@@ -65,10 +65,10 @@ export default function LuanaCVPage() {
     "Python",
     "SQL",
     "Docker",
-    "Maven",
     "Mockito",
     "OpenRefine",
     "Microsoft 365",
+    "Excel"
   ];
 
   return (
@@ -83,22 +83,22 @@ export default function LuanaCVPage() {
         
         {/* HEADER */}
         <header className="mx-auto max-w-3xl text-center">
-          <p className="mt-5 inline-flex rounded-full border border-emerald-700/40 bg-white px-6 py-2 text-xl font-semibold text-emerald-800 shadow-sm dark:border-emerald-700/40 dark:bg-[#1a1326] dark:text-emerald-300">
+          <p className="mt-5 inline-flex rounded-full border border-emerald-500/60 bg-white px-6 py-2 text-xl font-semibold text-emerald-800 shadow-sm dark:border-emerald-700/40 dark:bg-[#1a1326] dark:text-emerald-300">
             CV
           </p>
 
-          <h1 className="mt-5 text-4xl font-semibold tracking-tight text-mauve-800 dark:text-white">
+          <h1 className="mt-5 text-4xl font-semibold tracking-tight text-mauve-700 dark:text-white">
             Luana Júlia Lichtblau
           </h1>
 
           <div className="mt-6 flex flex-wrap items-center justify-center gap-3 text-sm text-slate-600 dark:text-slate-300">
-            <span className="rounded-full border border-violet-300 bg-white px-4 py-2 shadow-sm ring-1 ring-violet-100 dark:border-violet-700/40 dark:bg-[#181420] dark:ring-violet-900/40">
+            <span className="rounded-full border border-violet-400 bg-white px-4 py-2 shadow-sm ring-1 ring-violet-100 dark:border-violet-700/40 dark:bg-[#181420] dark:ring-violet-900/40">
               Basel, Switzerland
             </span>
             <span className="rounded-full border border-emerald-700/40 bg-white px-4 py-2 shadow-sm ring-1 ring-emerald-100 dark:border-emerald-700/40 dark:bg-[#181420] dark:ring-emerald-900/40">
               luana.lichtblau@gmail.com
             </span>
-            <span className="rounded-full border border-emerald-700/40 bg-white px-4 py-2 shadow-sm ring-1 ring-violet-100 dark:border-violet-700/40 dark:bg-[#181420] dark:ring-violet-900/40">
+            <span className="rounded-full border border-violet-400 bg-white px-4 py-2 shadow-sm ring-1 ring-violet-100 dark:border-violet-700/40 dark:bg-[#181420] dark:ring-violet-900/40">
               +41 79 969 88 23
             </span>
           </div>
@@ -126,7 +126,7 @@ export default function LuanaCVPage() {
               {education.map((item) => (
                 <div key={item.title}>
                   <p className="text-sm text-slate-500 dark:text-slate-400">{item.period}</p>
-                  <h3 className="mt-1 text-lg font-semibold text-violet-700 dark:text-violet-300">
+                  <h3 className="mt-1 text-lg font-semibold text-emerald-600/80 dark:text-violet-300">
                     {item.title}
                   </h3>
                   <p className="text-sm text-slate-700 dark:text-slate-300">{item.place}</p>
@@ -141,7 +141,7 @@ export default function LuanaCVPage() {
 
         {/* EXPERIENCE */}
         <section className="mx-auto mt-12 max-w-3xl text-center">
-          <h2 className="text-xl font-semibold uppercase tracking-[0.24em] text-violet-600 dark:text-violet-400">
+          <h2 className="text-xl font-semibold uppercase tracking-[0.24em] text-mauve-700 dark:text-violet-400">
             Work Experience
           </h2>
 

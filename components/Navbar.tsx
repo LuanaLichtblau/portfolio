@@ -20,16 +20,9 @@ export default function Navbar() {
       
       <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4 md:px-10">
         
-        {/* Logo */}
-        <Link
-          href="/"
-          className="text-lg font-semibold tracking-tight text-mauve-800 dark:text-white"
-        >
-          Luana
-        </Link>
 
         {/* Links */}
-        <div className="flex items-center gap-3">
+        <div className="flex w-full items-center justify-end gap-3">
           
           <Link
             href="/"

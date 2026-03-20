@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 
 export default function Home() {
   return (
@@ -61,9 +62,13 @@ export default function Home() {
 
         <div className="flex justify-center lg:justify-end">
           <div className="flex h-80 w-72 items-center justify-center rounded-3xl border border-white/60 bg-white/70 p-4 shadow-xl backdrop-blur transition-colors dark:border-slate-800 dark:bg-mauve-800/70 md:h-96 md:w-80">
-            <div className="flex h-full w-full items-center justify-center rounded-2xl border-2 border-dashed border-violet-200 bg-gradient-to-br from-violet-50 to-emerald-50 text-center text-sm text-slate-500 transition-colors dark:border-violet-800 dark:from-violet-950 dark:to-emerald-950 dark:text-slate-400">
-              Your photo here
-            </div>
+            <Image 
+              src="/LuanaPic.jpg"
+              alt="Luana portrait"
+              width={400}
+              height={500}
+              className="h-full w-full rounded-2xl object-cover"
+            />
           </div>
         </div>
       </section>

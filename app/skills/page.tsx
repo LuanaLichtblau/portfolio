@@ -1,142 +1,175 @@
 import { ChevronDown } from "lucide-react";
 
+type TopSection = {
+  title: string;
+  accent: "violet" | "emerald";
+  modules: string[];
+  acquiredSkills: string[];
+  infoText: string;
+};
+
+type BottomTextSection = {
+  heading: string;
+  text: string;
+};
+
+type BottomSection = {
+  title: string;
+  accent: "violet" | "emerald";
+  sections: BottomTextSection[];
+  modules?: string[];
+  link?: {
+    label: string;
+    href: string;
+  };
+};
+
 export default function SkillsPage() {
-  const sections = [
+  const topSections: TopSection[] = [
     {
       title: "Programming & Software Engineering",
-      color: "violet",
-      items: [
-        {
-          title: "Object-Oriented Programming",
-          subtitle: "Java, clean code principles, structured problem solving",
-          short:
-            "Built a strong foundation in object-oriented programming and software design.",
-          details:
-            "Through programming modules and practical exercises, I learned how to structure code, work with classes and objects, apply abstraction, and solve problems in a systematic way. I also strengthened my understanding of readable code, debugging, and implementation logic.",
-        },
-        {
-          title: "Software Engineering",
-          subtitle: "Testing, modular design, maintainability",
-          short:
-            "Developed an understanding of how software projects are designed, structured, and maintained.",
-          details:
-            "This area helped me understand software development beyond writing code. I worked with concepts such as maintainability, modularity, testing, and software quality. I also gained experience in thinking about software architecture and long-term usability.",
-        },
-        {
-          title: "Practical Coding Projects",
-          subtitle: "Hands-on implementation in academic work",
-          short:
-            "Applied programming concepts in exercises and project-based coursework.",
-          details:
-            "Coursework gave me the opportunity to implement solutions in practice, improve my debugging process, and get more comfortable translating requirements into working code. It also improved my confidence when dealing with unfamiliar technical problems.",
-        },
+      accent: "violet",
+      modules: [
+        "Object Oriented Programming with Java",
+        "Data Base Systems",
+        "Software Construction",
+        "Requirements Engineering",
+        "Software Development Processes",
       ],
+      acquiredSkills: [
+        "Java",
+        "SQL",
+        "NoSQL",
+        "Agile Processes",
+        "Database Design",
+        "Software Testing",
+        "Git",
+        "CI/CD",
+        "Build Tools",
+        "Clean Code",
+        "Software Architecture Basics",
+        "User Stories",
+        "Requirement Analysis",
+      ],
+      infoText: `• Developed Java applications with GUI and persistent data storage
+• Applied object-oriented programming and core data structures (List, Map, Set)
+• Worked with streams, lambda expressions and modern Java features
+• Implemented unit testing and debugging workflows
+• Designed and implemented relational databases using SQL
+• Applied clean code principles and refactoring techniques
+
+Development Workflow:
+• Worked with version control and build tools
+• Applied CI/CD concepts and automated workflows
+• Structured projects using modular architecture principles
+• Defined requirements using user stories, use cases and UML`,
     },
     {
       title: "ICT Systems",
-      color: "emerald",
-      items: [
-        {
-          title: "System Foundations",
-          subtitle: "Infrastructure, system thinking, technical environments",
-          short:
-            "Learned how different technical systems interact and support software solutions.",
-          details:
-            "This area strengthened my understanding of how systems are structured and connected. I gained insight into technical environments, infrastructure basics, and the broader context in which software operates. It helped me think more holistically about technology.",
-        },
-        {
-          title: "Databases & Data Handling",
-          subtitle: "SQL, structured data, querying and organization",
-          short:
-            "Built foundational knowledge in handling, structuring, and querying data.",
-          details:
-            "Through database-related learning, I improved my understanding of relational structures, SQL queries, and data organization. This connected very well to my professional interest in data quality, analysis, and structured information systems.",
-        },
-        {
-          title: "Tools & Technical Workflows",
-          subtitle: "Docker, Maven, technical setup and development tooling",
-          short:
-            "Worked with tools that support professional software development workflows.",
-          details:
-            "I gained experience with development tools and workflows that are relevant in modern technical environments. This includes understanding how tools help with dependency management, setup consistency, project execution, and technical collaboration.",
-        },
+      accent: "emerald",
+      modules: [
+        "IT System Management",
+        "System Administration",
+        "Data Networks",
       ],
+      acquiredSkills: [
+        "Linux",
+        "System Administration",
+        "Networking",
+        "TCP/IP",
+        "Routing (RIP, OSPF)",
+        "Operating Systems",
+        "Shell Scripting",
+        "System Monitoring",
+        "Virtualization Basics",
+        "IT Service Management",
+        "Security Basics",
+      ],
+      infoText: `• Administered Linux systems (users, permissions, file systems)
+• Configured networking basics (TCP/IP, routing, OSI model)
+• Worked with shell commands and basic scripting
+• Monitored system performance and managed resources
+
+Project Work:
+• Deployed Gitea with MariaDB in a Linux environment
+• Integrated services using NGINX and SSL
+• Implemented automated backups
+• Integrated monitoring using Prometheus and Grafana`,
     },
+  ];
+
+  const bottomSections: BottomSection[] = [
     {
       title: "Technical Project Work",
-      color: "violet",
-      items: [
+      accent: "violet",
+      sections: [
         {
-          title: "Team-Based Project Experience",
-          subtitle: "Collaboration, implementation, shared responsibility",
-          short:
-            "Worked on academic projects involving planning, technical execution, and teamwork.",
-          details:
-            "Project work in my studies helped me develop collaboration skills in technical settings. I learned how to divide tasks, communicate clearly, align on solutions, and contribute to a common technical goal while keeping quality and deadlines in mind.",
+          heading: "Project",
+          text: "This year-long project was carried out for Syngenta, a global agricultural company. The goal was to address inconsistent agricultural trial protocols and improve standardization without disrupting the researchers’ existing workflow.",
         },
         {
-          title: "Applied Problem Solving",
-          subtitle: "From requirements to implementation",
-          short:
-            "Strengthened my ability to approach open-ended technical tasks in a structured way.",
-          details:
-            "Projects taught me how to deal with uncertainty, changing requirements, and practical constraints. I learned how to break down broader tasks, iterate on solutions, and connect theoretical concepts with practical outcomes.",
+          heading: "Team, Role & Process",
+          text: "We worked in a Scrum team of 7 people. During the first half of the project, I contributed as a Developer. In the second half, I took on a combined Developer + Scrum Master role, supporting both implementation and team coordination.",
         },
         {
-          title: "Documentation & Presentation",
-          subtitle: "Communicating technical work clearly",
-          short:
-            "Improved the way I document, explain, and present technical solutions.",
-          details:
-            "Beyond implementation itself, project work also trained me to communicate results clearly. I learned how to document decisions, explain technical ideas to others, and present outcomes in a structured and understandable way.",
+          heading: "Technical Solution",
+          text: "We developed a prototype application using large language models (LLMs) to review and standardize agricultural testing protocols. The solution follows a two-stage approach: first, protocols are analyzed to detect inconsistencies, and then they are regenerated in a more consistent and structured format.",
         },
       ],
+      link: {
+        label: "View project page",
+        href: "https://web0.fhnw.ch/ht/informatik/ip34/26bb/agriculturetrialsexplorer/",
+      },
     },
     {
       title: "Mathematics",
-      color: "emerald",
-      items: [
+      accent: "emerald",
+      modules: [
+        "Discrete Probability",
+        "Introduction to Analysis",
+        "Linear Algebra and Geometry",
+        "Mathematical Foundations of Computer Science",
+      ],
+      sections: [
         {
-          title: "Mathematical Thinking",
-          subtitle: "Logic, abstraction, structured reasoning",
-          short:
-            "Developed analytical thinking and a more precise approach to technical problem solving.",
-          details:
-            "Mathematics has helped me strengthen logical reasoning, abstraction, and precision. It improved the way I break down problems and work through complex topics step by step, which is highly relevant in programming and technical analysis.",
+          heading: "Foundation",
+          text: "Mathematics strengthens analytical thinking, abstraction, and structured approach to technical problems.",
         },
         {
-          title: "Foundations for Computer Science",
-          subtitle: "Conceptual support for algorithms and systems",
-          short:
-            "Built the theoretical basis that supports many areas of computer science.",
-          details:
-            "This area supports my broader technical understanding by providing a formal basis for computational thinking. It has been especially useful for understanding structures, methods, and the reasoning behind technical concepts in computer science.",
+          heading: "Relevance for Computer Science",
+          text: "It supports logical reasoning and helps to understand more complex technical concepts with greater precision and clarity.",
         },
       ],
     },
   ];
 
-  const getSectionClasses = (color: "violet" | "emerald") => {
-    if (color === "emerald") {
+  const styles = (accent: "violet" | "emerald") => {
+    if (accent === "emerald") {
       return {
-        heading: "text-emerald-700 dark:text-emerald-400",
         ring: "ring-emerald-100 dark:ring-emerald-900/40",
-        pill: "border-emerald-700/40 bg-white text-emerald-800 dark:border-emerald-700/40 dark:bg-[#1a1326] dark:text-emerald-300",
+        heading: "text-emerald-700 dark:text-emerald-400",
+        moduleTag:
+          "border border-emerald-700/30 bg-emerald-100/40 text-emerald-800 dark:border-emerald-700/40 dark:bg-emerald-950/30 dark:text-emerald-300",
+        skillTag:
+          "border border-emerald-700/20 bg-white text-slate-700 dark:border-emerald-700/40 dark:bg-[#20192b] dark:text-slate-200",
+        divider: "border-emerald-100 dark:border-emerald-900/40",
         moreInfo:
           "bg-emerald-50 text-emerald-700 ring-1 ring-emerald-100 dark:bg-emerald-950/30 dark:text-emerald-300 dark:ring-emerald-900/40",
-        detailBorder: "border-emerald-100 dark:border-emerald-900/40",
-        detailBox: "dark:bg-[#20192b] dark:ring-emerald-900/40",
+        subheading: "text-emerald-700 dark:text-emerald-400",
       };
     }
 
     return {
-      heading: "text-violet-700 dark:text-violet-400",
       ring: "ring-violet-100 dark:ring-violet-900/40",
-      pill: "border-violet-900/40 bg-white text-violet-950/70 dark:border-violet-700/40 dark:bg-[#1a1326] dark:text-violet-300",
+      heading: "text-violet-700 dark:text-violet-400",
+      moduleTag:
+        "border border-violet-300 bg-violet-100/40 text-violet-800 dark:border-violet-700/40 dark:bg-[#1a1326] dark:text-violet-300",
+      skillTag:
+        "border border-violet-200 bg-white text-slate-700 dark:border-violet-700/40 dark:bg-[#20192b] dark:text-slate-200",
+      divider: "border-violet-100 dark:border-violet-900/40",
       moreInfo:
         "bg-violet-50 text-violet-700 ring-1 ring-violet-100 dark:bg-[#1a1326] dark:text-violet-300 dark:ring-violet-900/40",
-      detailBorder: "border-violet-100 dark:border-violet-900/40",
-      detailBox: "dark:bg-[#20192b] dark:ring-violet-900/40",
+      subheading: "text-violet-700 dark:text-violet-400",
     };
   };
 
@@ -147,91 +180,150 @@ export default function SkillsPage() {
         details > summary::-webkit-details-marker { display: none; }
       `}</style>
 
-      <div className="mx-auto max-w-5xl px-6 py-12 md:px-10 md:py-20">
+      <div className="mx-auto max-w-6xl px-6 py-12 md:px-10 md:py-20">
         <header className="mx-auto max-w-3xl text-center">
           <p className="mt-5 inline-flex rounded-full border border-violet-900/40 bg-white px-6 py-2 text-xl font-semibold text-violet-950/70 shadow-sm dark:border-violet-700/40 dark:bg-[#1a1326] dark:text-violet-300">
             Skills
           </p>
 
           <h1 className="mt-5 text-4xl font-semibold tracking-tight text-mauve-800 dark:text-white">
-            Skill Set & Current Education
+            Skill Set & Education
           </h1>
 
           <p className="mx-auto mt-6 max-w-2xl text-[15px] leading-7 text-slate-700 md:text-base dark:text-slate-300">
             This page provides an overview of the skills I acquired through
-            completed modules and project work in my studies.
+            completed modules or projects in my studies.
           </p>
         </header>
 
-        <div className="mt-14 space-y-12">
-          {sections.map((section) => {
-            const styles = getSectionClasses(
-              section.color as "violet" | "emerald"
-            );
+        <section className="mt-14 grid gap-6 lg:grid-cols-2">
+          {topSections.map((section) => {
+            const s = styles(section.accent);
 
             return (
-              <section key={section.title} className="mx-auto max-w-4xl">
-                <div className="mb-6 text-center">
-                  <h2
-                    className={`text-xl font-semibold uppercase tracking-[0.24em] ${styles.heading}`}
-                  >
-                    {section.title}
-                  </h2>
-                </div>
+              <div
+                key={section.title}
+                className={`rounded-[1.75rem] bg-white/80 p-6 shadow ring-1 transition-colors dark:bg-[#181420] ${s.ring} md:p-8`}
+              >
+                <h2
+                  className={`text-center text-lg font-semibold uppercase tracking-[0.24em] ${s.heading}`}
+                >
+                  {section.title}
+                </h2>
 
-                <div className="space-y-5">
-                  {section.items.map((item) => (
-                    <details
-                      key={item.title}
-                      className={`group overflow-hidden rounded-[1.75rem] bg-white/80 shadow ring-1 backdrop-blur transition hover:-translate-y-0.5 dark:bg-[#181420] ${styles.ring}`}
+                <div className="mt-8 flex flex-wrap justify-center gap-3">
+                  {section.modules.map((module) => (
+                    <span
+                      key={module}
+                      className={`rounded-full px-4 py-2 text-sm font-medium ${s.moduleTag}`}
                     >
-                      <summary className="cursor-pointer px-6 py-6 md:px-8">
-                        <div className="flex flex-col items-center gap-3 text-center">
-                          <div
-                            className={`inline-flex rounded-full border px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.18em] shadow-sm ${styles.pill}`}
-                          >
-                            Module / Project Area
-                          </div>
-
-                          <h3 className="text-2xl font-semibold tracking-tight text-mauve-800 dark:text-white md:text-3xl">
-                            {item.title}
-                          </h3>
-
-                          <p className="max-w-2xl text-sm text-slate-600 md:text-base dark:text-slate-300">
-                            {item.subtitle}
-                          </p>
-
-                          <p className="max-w-2xl text-sm leading-6 text-slate-700 dark:text-slate-300">
-                            {item.short}
-                          </p>
-
-                          <div
-                            className={`mt-2 inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-medium transition ${styles.moreInfo}`}
-                          >
-                            <span>More info</span>
-                            <ChevronDown className="h-4 w-4 transition duration-300 group-open:rotate-180" />
-                          </div>
-                        </div>
-                      </summary>
-
-                      <div
-                        className={`border-t px-6 py-6 md:px-10 ${styles.detailBorder}`}
-                      >
-                        <div
-                          className={`mx-auto max-w-2xl rounded-3xl bg-white/90 px-6 py-5 shadow-sm ring-1 ring-slate-100 transition-colors ${styles.detailBox}`}
-                        >
-                          <p className="text-[15px] leading-7 text-slate-700 md:text-base dark:text-slate-300">
-                            {item.details}
-                          </p>
-                        </div>
-                      </div>
-                    </details>
+                      {module}
+                    </span>
                   ))}
                 </div>
-              </section>
+
+                <div className={`my-8 border-t ${s.divider}`} />
+
+                <h3 className="text-center text-sm font-semibold uppercase tracking-[0.2em] text-slate-500 dark:text-slate-400">
+                  Acquired Skills
+                </h3>
+
+                <div className="mt-5 flex flex-wrap justify-center gap-3">
+                  {section.acquiredSkills.map((skill) => (
+                    <span
+                      key={skill}
+                      className={`rounded-full px-4 py-2 text-sm font-medium ${s.skillTag}`}
+                    >
+                      {skill}
+                    </span>
+                  ))}
+                </div>
+
+                <details className="group mt-8 overflow-hidden rounded-2xl bg-white/70 shadow-sm ring-1 ring-slate-100 transition-colors dark:bg-[#20192b] dark:ring-slate-800">
+                  <summary className="cursor-pointer px-5 py-4">
+                    <div
+                      className={`inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-medium transition ${s.moreInfo}`}
+                    >
+                      <span>More info</span>
+                      <ChevronDown className="h-4 w-4 transition duration-300 group-open:rotate-180" />
+                    </div>
+                  </summary>
+
+                  <div className={`border-t px-5 py-5 ${s.divider}`}>
+                    <p className="whitespace-pre-line text-[15px] leading-7 text-slate-700 dark:text-slate-300">
+                      {section.infoText}
+                    </p>
+                  </div>
+                </details>
+              </div>
             );
           })}
-        </div>
+        </section>
+
+        <section className="mt-12 grid gap-6 lg:grid-cols-2">
+          {bottomSections.map((section) => {
+            const s = styles(section.accent);
+
+            return (
+              <div
+                key={section.title}
+                className={`rounded-[1.75rem] bg-white/80 p-6 shadow ring-1 transition-colors dark:bg-[#181420] ${s.ring} md:p-8`}
+              >
+                <h2
+                  className={`text-center text-lg font-semibold uppercase tracking-[0.24em] ${s.heading}`}
+                >
+                  {section.title}
+                </h2>
+
+                {section.modules && section.modules.length > 0 ? (
+                  <div className="mt-8 flex flex-wrap justify-center gap-3">
+                    {section.modules.map((module) => (
+                      <span
+                        key={module}
+                        className={`rounded-full px-4 py-2 text-sm font-medium ${s.moduleTag}`}
+                      >
+                        {module}
+                      </span>
+                    ))}
+                  </div>
+                ) : null}
+
+                <div className="mt-8 space-y-6">
+                  {section.sections.map((entry, index) => (
+                    <div key={entry.heading}>
+                      <h3
+                        className={`text-sm font-semibold uppercase tracking-[0.18em] ${s.subheading}`}
+                      >
+                        {entry.heading}
+                      </h3>
+                      <p className="mt-2 text-[15px] leading-7 text-slate-700 dark:text-slate-300">
+                        {entry.text}
+                      </p>
+                      {index < section.sections.length - 1 ? (
+                        <div className={`mt-5 border-t ${s.divider}`} />
+                      ) : null}
+                    </div>
+                  ))}
+
+                  {section.link ? (
+                    <>
+                      <div className={`border-t pt-6 ${s.divider}`}>
+                        <a
+                          href={section.link.href}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className={`inline-flex rounded-full px-4 py-2 text-sm font-medium transition ${s.moreInfo}`}
+                        >
+                          {section.link.label}
+                        </a>
+                      </div>
+                    </>
+                  ) : null}
+                </div>
+              </div>
+            );
+          })}
+        </section>
       </div>
     </div>
   );

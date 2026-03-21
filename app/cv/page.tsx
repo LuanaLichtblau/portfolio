@@ -95,12 +95,19 @@ export default function LuanaCVPage() {
             <span className="rounded-full border border-violet-400 bg-white px-4 py-2 shadow-sm ring-1 ring-violet-100 dark:border-violet-700/40 dark:bg-[#181420] dark:ring-violet-900/40">
               Basel, Switzerland
             </span>
-            <span className="rounded-full border border-emerald-700/40 bg-white px-4 py-2 shadow-sm ring-1 ring-emerald-100 dark:border-emerald-700/40 dark:bg-[#181420] dark:ring-emerald-900/40">
+            <a  href="mailto:luana.lichtblau@gmail.com" 
+            className="rounded-full border border-emerald-700/40 bg-white px-4 py-2 shadow-sm ring-1 ring-emerald-100 dark:border-emerald-700/40 dark:bg-[#181420] dark:ring-emerald-900/40">
               luana.lichtblau@gmail.com
-            </span>
-            <span className="rounded-full border border-violet-400 bg-white px-4 py-2 shadow-sm ring-1 ring-violet-100 dark:border-violet-700/40 dark:bg-[#181420] dark:ring-violet-900/40">
-              +41 79 969 88 23
-            </span>
+            </a>
+            <a href="https://www.linkedin.com/in/luana-lichtblau"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="rounded-full border border-violet-400 bg-white px-4 py-2 shadow-sm ring-1 ring-violet-100 dark:border-violet-700/40 dark:bg-[#181420] dark:ring-violet-900/40">
+
+          
+                  LinkedIn Profile
+              
+            </a>
           </div>
         </header>
 

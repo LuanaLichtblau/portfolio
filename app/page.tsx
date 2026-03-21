@@ -64,7 +64,7 @@ export default function Home() {
   {/* IMAGE */}
   <div className="flex h-80 w-72 items-center justify-center rounded-3xl border border-white/60 bg-white/70 p-4 shadow-xl backdrop-blur transition-colors dark:border-slate-800 dark:bg-mauve-800/70 md:h-96 md:w-80">
     <Image 
-      src="/Luana1.jpeg"
+      src="/final.jpeg"
       alt="Luana portrait"
       width={400}
       height={500}
@@ -118,7 +118,7 @@ export default function Home() {
         <div className="grid gap-6 md:grid-cols-2">
           <Link
             href="/skills"
-            className="group rounded-3xl bg-white p-8 shadow-md ring-1 ring-violet-100 transition hover:-translate-y-1 hover:shadow-xl dark:bg-mauve-800 dark:ring-violet-900"
+            className="group rounded-3xl bg-white p-8 shadow-md ring-1 ring-violet-200 transition hover:-translate-y-1 hover:shadow-xl dark:bg-mauve-800 dark:ring-violet-900"
           >
             <p className="text-sm font-semibold uppercase tracking-[0.25em] text-violet-900/80 dark:text-violet-400">
               Skill Set & Education

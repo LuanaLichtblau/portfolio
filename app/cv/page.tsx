@@ -5,6 +5,15 @@ import Image from "next/image";
 export default function LuanaCVPage() {
   const experiences = [
     {
+      period: "05/2026 – now",
+      title: "AI Trainer & Data Evaluator (Freelance)",
+      subtitle: "DataAnnotation · Remote",
+      summary:
+        "Evaluating and fine-tuning AI model responses, data annotation, and quality assessment.",
+      details:
+        "Freelance work focusing on training and optimizing large language models and AI systems. Core tasks include evaluating model outputs for accuracy, reasoning, logic, and instruction adherence, as well as annotating complex datasets and conducting comparative response evaluations to improve AI performance and safety.",
+    },
+    {
       period: "06/2023 – 10/2024",
       title: "Data Quality Management",
       subtitle: "Inhouse Consulting · Basler Kantonalbank",

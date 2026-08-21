@@ -47,7 +47,6 @@ export default function LuanaCVPage() {
       period: "09/2023 – now",
       title: "BSc Computer Science",
       place: "University of Applied Sciences and Arts Northwestern Switzerland (FHNW)",
-      note: "Expected graduation: 2027",
     },
     {
       period: "08/2022 – 07/2023",
@@ -145,11 +144,6 @@ export default function LuanaCVPage() {
                   <p className="text-sm text-slate-700 dark:text-slate-300">
                     {item.place}
                   </p>
-                  {item.note && (
-                    <p className="text-sm text-slate-500 dark:text-slate-400">
-                      {item.note}
-                    </p>
-                  )}
                 </div>
               ))}
             </div>

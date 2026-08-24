@@ -19,12 +19,11 @@ export default function Home() {
             <span className="font-semibold text-emerald-700/80 dark:text-emerald-500">
               EU and Brazilian citizenship
             </span>
-            , seeking opportunities to work and study abroad.
+            , seeking opportunities to work and study.
           </p>
 
           <p className="mt-5 max-w-xl text-base leading-7 text-slate-600 md:text-lg dark:text-slate-400">
-            I am striving to build my career in an international
-            setting. I am excited to relocate so I can continue learning through new experiences.
+            Curious by nature and keen on using modern technologies to find simple and smart solutions. I am striving to work in an innovative environment where I can learn, grow, and deliver work that creates real value.
           </p>
 
           <div className="mt-8 flex flex-wrap gap-3">

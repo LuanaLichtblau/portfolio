@@ -18,7 +18,7 @@ export default function LuanaCVPage() {
       title: "Data Quality Management",
       subtitle: "Inhouse Consulting · Basler Kantonalbank",
       summary:
-        "Data cleaning, analysis and restructuring, project work involving technical solutions for cooperate and client data",
+        "Data cleaning, analysis and restructuring, project work involving technical solutions for corporate and client data.",
       details:
         "Worked on data quality and data architecture topics in a strategic environment. I supported documentation and control of cleansing processes and helped restructure datasets applying technical solutions. I also contributed to reporting and governance-related tasks. This role strengthened my analytical thinking and my interest in the intersection of data, software and management.",
     },
@@ -48,6 +48,33 @@ export default function LuanaCVPage() {
         "Data monitoring, IT issue handling, and practical troubleshooting.",
       details:
         "During a high-pressure operational period, I worked closely with data and software-related issues, monitored information quality, and helped solve technical problems. I also created practical workarounds when systems did not function as expected. This improved my resilience and problem-solving approach.",
+    },
+  ];
+
+  const additionalExperience = [
+    {
+      period: "07/2021 – 09/2021",
+      title: "Retail & Operations Assistant",
+      company: "Migros",
+      description: "Store and warehouse organization, customer service, and product merchandising.",
+    },
+    {
+      period: "06/2020 – 10/2020",
+      title: "Sales & Inventory Assistant",
+      company: "Migrolino GmbH (alongside education)",
+      description: "Cashier duties, inventory management, store organization, and shift settlements.",
+    },
+    {
+      period: "06/2017 – 01/2020",
+      title: "Brand Ambassador & Hostess (On-call)",
+      company: "Promokant GmbH (alongside education)",
+      description: "Distribution campaigns, event hostessing, product tastings, and catering.",
+    },
+    {
+      period: "08/2016 – 05/2017",
+      title: "Dialoguer / Fundraiser",
+      company: "Brava NGO (Lecho GmbH)",
+      description: "Direct outreach, public communication, and securing donor commitments.",
     },
   ];
 
@@ -179,10 +206,10 @@ export default function LuanaCVPage() {
           </div>
         </section>
 
-        {/* EXPERIENCE */}
+        {/* TECHNICAL WORK EXPERIENCE */}
         <section className="mx-auto mt-12 max-w-3xl text-center">
           <h2 className="text-xl font-semibold uppercase tracking-[0.24em] text-mauve-700 dark:text-violet-400">
-            Technical Work Experience
+            Technical & Professional Experience
           </h2>
 
           <div className="mt-8 space-y-5">
@@ -223,6 +250,59 @@ export default function LuanaCVPage() {
                 </div>
               </details>
             ))}
+          </div>
+        </section>
+
+        {/* ADDITIONAL WORK EXPERIENCE */}
+        <section className="mx-auto mt-12 max-w-3xl text-center">
+          <h2 className="text-xl font-semibold uppercase tracking-[0.24em] text-mauve-700 dark:text-violet-400">
+            Additional & Customer-Facing Experience
+          </h2>
+
+          <div className="mt-8">
+            <details className="group rounded-[1.75rem] bg-white/80 shadow ring-1 ring-violet-100 dark:bg-[#181420] dark:ring-violet-900/40">
+              <summary className="cursor-pointer px-6 py-6">
+                <div className="flex flex-col items-center gap-2">
+                  <h3 className="text-xl font-semibold text-violet-900/80 dark:text-violet-300">
+                    Service, Retail & Direct Communication
+                  </h3>
+                  <p className="text-sm text-slate-500 dark:text-slate-400">
+                    2016 – 2021
+                  </p>
+                  <p className="mt-2 max-w-xl text-sm leading-6 text-slate-700 dark:text-slate-300">
+                    Practical experience in fast-paced retail, fundraising, and customer relations alongside my education.
+                  </p>
+                  <div className="mt-3 inline-flex items-center gap-2 rounded-full bg-violet-50 px-4 py-2 text-sm text-violet-700 dark:bg-violet-950/30 dark:text-violet-300">
+                    View roles
+                    <ChevronDown className="h-4 w-4 transition group-open:rotate-180" />
+                  </div>
+                </div>
+              </summary>
+
+              <div className="border-t border-violet-100 px-6 py-6 text-left dark:border-violet-900/40">
+                <div className="grid gap-6 sm:grid-cols-2">
+                  {additionalExperience.map((job) => (
+                    <div
+                      key={job.title}
+                      className="rounded-xl border border-slate-100 bg-white/50 p-4 dark:border-slate-800/60 dark:bg-[#120d1a]"
+                    >
+                      <span className="text-xs font-medium text-slate-500 dark:text-slate-400">
+                        {job.period}
+                      </span>
+                      <h4 className="mt-1 text-base font-semibold text-violet-900/90 dark:text-violet-300">
+                        {job.title}
+                      </h4>
+                      <p className="text-xs font-medium text-emerald-700 dark:text-emerald-400">
+                        {job.company}
+                      </p>
+                      <p className="mt-2 text-xs leading-5 text-slate-600 dark:text-slate-300">
+                        {job.description}
+                      </p>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </details>
           </div>
         </section>
 
